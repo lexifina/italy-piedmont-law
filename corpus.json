@@ -1,0 +1,21 @@
+{
+ "corpus": "it/piedmont/acts",
+ "path": "italy/piedmont/acts",
+ "acts": 983,
+ "future_branch": "futuro",
+ "publisher": "Consiglio regionale del Piemonte, Arianna - Banca Dati Normativa",
+ "name": "Piedmont",
+ "code": "IT-21",
+ "language": "it",
+ "coverage": "983 acts, 983 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2026-10-30",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Consiglio regionale del Piemonte, Arianna - Banca Dati Normativa.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
+ }
+}
